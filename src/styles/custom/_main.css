@@ -1,0 +1,15 @@
+:root {
+  font-family: sans-serif;
+}
+
+.tab-btn {
+  @apply border-2 rounded-full p-2 bg-sky-200 text-black cursor-pointer hover:bg-sky-300;
+}
+
+.tab-btn--active {
+  @apply border-sky-400;
+}
+
+.tab-btn--inactive {
+  @apply border-sky-400/10;
+}

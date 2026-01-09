@@ -1,3 +1,2 @@
-:root {
-  font-family: sans-serif;
-}
+@import "tailwindcss";
+@import "./custom/_main.css";
